@@ -104,7 +104,7 @@ This gives you fine-grained control — only the specified user (and key) will b
 
 ---
 
-## Step-04: Connect Using Your Local Desktop Terminal
+## Step-04: Connect Using Your Local Desktop Terminal/ Google CLI
 
 Once your SSH key has been added to the **instance-level metadata**, you can connect to your VM directly from your **local terminal** using the private key you generated earlier.
 
@@ -112,7 +112,7 @@ Once your SSH key has been added to the **instance-level metadata**, you can con
 
 ### Procedure
 
-1. **Open your local terminal** (macOS Terminal, PowerShell, or Linux shell).  
+1. **Open your terminal** (macOS Terminal, PowerShell, Linux shell or Google CLI).  
 2. **Navigate to the directory** where your SSH keys are stored:
    ```
    cd ssh-keys
