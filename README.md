@@ -60,17 +60,17 @@ For more context, review the [Risks of Manual Key Management](https://cloud.goog
 cd ssh-keys
 
 # Generate SSH Keys
-ssh-keygen -t rsa -f ssh-keys-ania2 -C ania2
+ssh-keygen -t rsa -f ssh-keys-instance-level -C ania2
 
 # File Names
-# SSH Private Key: ssh-keys-ania2
-# SSH Public Key:  ssh-keys-ania2.pub
+# SSH Private Key: ssh-keys-instance-level
+# SSH Public Key:  ssh-keys-instance-level.pub
 
 # Restrict access to your private key so that only you can read it
-chmod 400 ssh-keys-ania2
+chmod 400 ssh-keys-instance-level
 
 # View and copy the public key content
-cat ssh-keys-ania2.pub
+cat ssh-keys-instance-level.pub
 ```
 ---
 
@@ -96,7 +96,7 @@ This gives you fine-grained control — only the specified user (and key) will b
 
 5. Open your local key file and copy its contents:
    ```
-   cat ssh-keys-ania2.pub
+   cat ssh-keys-instance-level.pub
    ```
 6. Paste the public key content into the text box in the Console.
 7. Click Save.
